@@ -1,6 +1,6 @@
 // Offline support: always try the network first (so new questions show up),
 // fall back to the last saved copy when offline.
-const CACHE = 'quizbank-v2';
+const CACHE = 'quizbank-v3';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(

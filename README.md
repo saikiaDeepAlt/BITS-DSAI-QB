@@ -4,9 +4,12 @@ A simple quiz bank for four BITS DSAI courses: DPP, FE, SMI and DVS.
 
 **Live site:** https://saikiadeepalt.github.io/BITS-DSAI-QB/
 
-- Pick a subject, then a week; answer questions in a list or one by one.
-- Every question shows right/wrong and an explanation, and is tagged **course** (from the official quizzes) or **agent** (AI-written).
-- Progress, starred questions and weak topics are saved in your browser; use *Back up / Restore* on the home page to move them between devices.
+- Pick a subject, then a week; answer in a list or one question at a time (swipe or use the keyboard).
+- Instant right/wrong with a full explanation; every question is tagged **course** (official quizzes) or **agent** (AI-written).
+- **Daily review** with spaced repetition, plus Mistakes, Starred and personal Notes lists.
+- **Mock tests**: timed, exam-style, with a question palette, flags and a topic-wise result.
+- **Progress**: XP and levels, daily streak and goal, activity heatmap, badges, weakest-topics view, search.
+- Works offline once opened; progress is saved in your browser (*Back up / Restore* moves it between devices).
 
 ## Adding questions
 
